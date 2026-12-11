@@ -69,12 +69,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "anyhow"
-version = "1.0.104"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "330a5ed07fa54e4702c9d6c4174f74427fc0ef6e214bbd677ae50a5099946470"
-
-[[package]]
 name = "argon2"
 version = "0.5.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -906,11 +900,11 @@ checksum = "c08d65885ee38876c4f86fa503fb49d7b507c2b62552df7c70b2fce627e06381"
 name = "open-backup"
 version = "0.2.0"
 dependencies = [
- "anyhow",
  "clap",
  "dirs",
  "notify",
  "open-backup-core",
+ "rstd-anyhow",
  "serde",
  "serde_json",
 ]
@@ -919,15 +913,15 @@ dependencies = [
 name = "open-backup-core"
 version = "0.2.0"
 dependencies = [
- "anyhow",
  "argon2",
- "base64",
  "blake3",
  "chacha20poly1305",
  "dirs",
  "getrandom 0.2.17",
  "keyring",
  "rayon",
+ "rstd-anyhow",
+ "rstd-base64",
  "serde",
  "serde_json",
  "sha1",
@@ -1155,6 +1149,16 @@ dependencies = [
  "quote",
  "syn 3.0.8",
 ]
+
+[[package]]
+name = "rstd-anyhow"
+version = "0.1.0"
+source = "git+https://github.com/aon-co-jp/RStd#bb748fe4cae9a75ca66825cbed4669256011559e"
+
+[[package]]
+name = "rstd-base64"
+version = "0.1.0"
+source = "git+https://github.com/aon-co-jp/RStd#bb748fe4cae9a75ca66825cbed4669256011559e"
 
 [[package]]
 name = "rustls"

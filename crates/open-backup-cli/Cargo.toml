@@ -6,7 +6,7 @@ license.workspace = true
 
 [dependencies]
 open-backup-core = { path = "../open-backup-core" }
-anyhow = "1"
+anyhow = { package = "rstd-anyhow", git = "https://github.com/aon-co-jp/RStd" }  # rstd (1)
 clap = { version = "4", features = ["derive"] }
 notify = "6"
 serde = { version = "1", features = ["derive"] }
